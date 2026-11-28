@@ -3,7 +3,7 @@
 **`kagernist`** on most platforms | Building vision systems, embedded devices, and ML-powered apps
 
 🎓 B.E. Computer Science @ Loyola-ICAM College of Engineering and Technology, Chennai (2026)  
-🏭 Intern, Assembly Maintenance (Vision Systems) @ Škoda Auto Volkswagen India, Pune (PM Internship Scheme)  
+🏭 Apprentice, Assembly Maintenance (Vision Systems) @ Škoda Auto Volkswagen India, Pune (PM Internship Scheme)  
 🔧 Working on shop-floor vision inspection, embedded test devices, and real-time ML systems
 
 ---
