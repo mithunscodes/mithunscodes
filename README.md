@@ -18,7 +18,6 @@ A low-cost device that listens for a car's horn at end-of-line testing and class
 ✨ **Highlights:**
 - Python prototype → embedded C/C++ port running standalone on an ESP32
 - I2S MEMS mic input with instant LED result (blue = single tone, green = dual tone)
-- ~₹1,300 in hardware vs. a ₹1L+ PLC-integrated alternative
 - Field-tested in the plant's test area
 - Demoed to Škoda leadership from the Czech headquarters and acknowledged by the global head of production
 
